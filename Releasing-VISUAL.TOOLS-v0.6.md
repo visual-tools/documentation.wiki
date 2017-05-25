@@ -5,7 +5,7 @@ So, what’s the point? Toolkit Overview:
 A cutting edge toolkit enabling you to create information rich visuals easily and quickly.
 
 to show stuff like:
-![](https://visual.tools/print/svg/Cut_down_or_planted_in_the_blink_of_an_eye_____howMany____count_of_40_.1e0715ac3509490095f3c09ba579b1fa.svg)
+![](https://visual.tools/print/svg/Cut_down_or_planted_in_the_blink_of_an_eye_____howMany____count_of_40_.4c7b95a1f5c942e6a620607b303f240c.svg)
 ![](https://visual.tools/print/svg/Example_graphic_from_Visual_Tools_____howMany____count_of_10_.ac4f3fdb0b70459583871bf8616903db.svg)
 
 Data Driven 3D Visualisations
