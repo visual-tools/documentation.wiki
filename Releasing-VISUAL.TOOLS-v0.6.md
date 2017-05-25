@@ -6,7 +6,7 @@ A cutting edge toolkit enabling you to create information rich visuals easily an
 
 to show / see.
 ![](https://visual.tools/print/svg/Cut_down_or_planted_in_the_blink_of_an_eye_____howMany____count_of_40_.1e0715ac3509490095f3c09ba579b1fa.svg)
-
+![](https://visual.tools/print/svg/Example_graphic_from_Visual_Tools_____howMany____count_of_10_.80ef2297679341cdb278ace16a5cba46.svg)
 Here are links to 5 feature tools that enable fairly simple data models to be displayed:
 
 How Many | How Much | Percentage | Money | Particles
