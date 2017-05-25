@@ -4,8 +4,9 @@ So, what’s the point? Toolkit Overview:
 
 A cutting edge toolkit enabling you to create information rich visuals easily and quickly.
 
-Using visual.tools you can very quickly produce information rich visuals
-![](https://visual.tools/print/svg/Example_graphics_from_Visual_Tools_____howMany____count_of_10_.07896f9fff604a9682b232195395b684.svg)
+(https://visual.tools/print/svg/Example_graphics_from_Visual_Tools_____howMany____count_of_10_.07896f9fff604a9682b232195395b684.svg)
+
+https://visual.tools/print/svg/Cut_down_or_planted_in_the_blink_of_an_eye_____howMany____count_of_40_.1e0715ac3509490095f3c09ba579b1fa.svg
 
 In this release we are sharing an initial set of visual tools that allow people to visualise information that would otherwise be difficult to show / see.
 
