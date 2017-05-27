@@ -1,4 +1,4 @@
-www.visual.tools 
+https://visual.tools 
 
 So, what’s the point? Toolkit Overview:
 
@@ -18,7 +18,7 @@ The Visual.Tools v0.6 is at Alpha testing phase. But we feel that it is good eno
 
 Please do get in contact if you would like to discuss how we can help to make these visual tools most useful to you. We also appreciate any feedback, comments, suggestions you may wish to offer us, or questions you may wish to ask.
 
-Note: This Toolkit features tools that contain preloaded data models. No guarantees can be given about the accuracies of data models, but we are quietly confident that the software is already functioning at a high degree of accuracy. Moving forward, we have plans to help people to share the sourcing of their data, and to make the data models more transparent.
+Note: This Toolkit features tools that contain preloaded data models. No guarantees can be given about the accuracies of data models, however the software is as accurate as the models added to it. Moving forward, we have plans to help people to share the sourcing of their data, and to make the data models more transparent.
 
 There are many ways we would like to develop these tools. The current release has been designed to be accessible to a wide range of user groups, while illustrating some significant capability in data modelling. No one interface will be right for everyone, we are developing a range of toolkit costumes, styles, ranges of complexity.
 
