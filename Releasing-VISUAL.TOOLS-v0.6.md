@@ -28,4 +28,4 @@ We understand that no one interface will be right for everyone, which is precise
 
 On this Visual-Tools Github we are setting up project boards - please do get involved. We want to keep all of the visualisation blueprints open source with copyleft licensing.
 
-chat@thisequals.net
+john@thisequals.net
